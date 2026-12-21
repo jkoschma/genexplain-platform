@@ -9,6 +9,7 @@ Guide
    How_it_works
    Load_data_new
    Workflows
+   Workflow_reports
    RNA_Seq
    Proteomics_new
    Epigenomics_new
