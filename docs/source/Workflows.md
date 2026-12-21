@@ -1,5 +1,7 @@
 # Workflows
 
+Many workflows finish with an interactive HTML report that summarizes the results of the run on one page. The report is saved in the results folder and opens automatically when the workflow has finished. The report types and the workflows that create them are described in [HTML reports of workflows](Workflow_reports.md).
+
 ## Common
 <!--
 ### Analyze any DNA sequence, EMBL
@@ -147,6 +149,8 @@ A result folder is generated and contains the two resulting target gene lists (E
 
 [Cluster result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/E2F_promoter_track%20(ChIP-seq%20target%20genes)/Genes%20clustered/Cluster%201
 
+At the end of the run, the workflow creates an interactive HTML report, *ChIP-seq target genes report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the significant terms of all classifications, with a chart of the top terms and filterable tables, and also lists the target genes of the peaks and their network clusters. See [Enrichment report](Workflow_reports.html#enrichment-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Compute differentially expressed genes (Affymetrix probes)
@@ -217,9 +221,9 @@ For non-changed genes : LogFoldChange < 0.002 and LogFoldChange > -0.002
 
 The resulting tables of up-regulated, down-regulated, and non-changed Affymetrix probeset IDs are converted into Ensembl gene tables with the Convert table method and annotated with additional gene information (gene descriptions, gene symbols, and species) via the Annotate table method.
 
-A result folder is generated and contains all tables, the histogram and a summary HTML report ([report example][Affy report]). All output results can be exported to your local computer.
+A result folder is generated and contains all tables and the histogram.
 
-[Affy report]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Experiment%20normalized%20(RMA)%20(Differentially%20expressed%20genes%20Affy)/Report
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -469,6 +473,8 @@ A result folder is generated and contains one folder with unfiltered EBarrays re
 [Ebay wf result2]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Normalized%20(RMA)%20DEGs%20with%20EBarrays/Output%20EBarrays/EBarrays%20result
 
 [Ebay wf result3]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Normalized%20(RMA)%20DEGs%20with%20EBarrays/Output%20EBarrays/EBarrays%20Marginal%20fit
+
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -808,6 +814,8 @@ A result folder is generated and contains one folder with unfiltered limma resul
 
 [Limma wf result2]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Normalized%20(RMA)%20(DEGs%20with%20limma)/Control%20vs.%20IFN_24/Up-regulated%20genes%20Ensembl
 
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Compute differentially expressed genes using Limma and Metadata
@@ -936,6 +944,8 @@ Upregulated: logFC > 0.5 && adjusted p-value < 0.05
 Down regulated: logFC < -0.5 && adjusted p-value < 0.05
 Non-changed genes logFC < 0.002 && logFC > -0.002
 ```
+
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -1479,6 +1489,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/ExpFASTQ_Files%20Full_RNAseq_with_HISAT2_featureCounts_limma%20(paired-end)/limma_results/DEGs_non_regulated
 
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Full RNAseq analysis with HISAT2, featureCounts and limma (single-end)
@@ -1594,6 +1606,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 [DEGs down]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/FASTQ_files%20Full_RNAseq_with_HISAT2_featureCounts_limma%20(single-end)/limma_results/DEGs_filtered_downregulated
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/FASTQ_files%20Full_RNAseq_with_HISAT2_featureCounts_limma%20(single-end)/limma_results/DEGs_non_regulated
+
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -1716,6 +1730,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/ExpFASTQ_Files%20Full_RNAseq_with_HISAT2_htseq-count_limma%20(paired-end)/limma_results/DEGs_non_regulated
 
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Full RNAseq analysis with HISAT2, htseq-counts and limma (single-end)
@@ -1833,6 +1849,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 [DEGs down]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/FASTQ_files%20Full_RNAseq_with_HISAT2_htseq-count_limma%20(single-end)/limma_results/DEGs_filtered_downregulated
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/FASTQ_files%20Full_RNAseq_with_HISAT2_htseq-count_limma%20(single-end)/limma_results/DEGs_non_regulated
+
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -1985,6 +2003,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/ExpFASTQ_Files%20Full_RNAseq_with_subread_featureCounts_limma%20(paired-end)/limma_results/DEGs_non_regulated
 
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Full RNAseq analysis with subread, featureCounts and limma (single-end)
@@ -2132,6 +2152,8 @@ Non-regulated genes: select middle percentage of DEGs (min 100 & max 1000)
 
 [DEGs non]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/FASTQ_files%20Full_RNAseq_with_subread_featureCounts_limma%20(single-end)/limma_results/DEGs_non_regulated
 
+At the end of the run, the workflow creates an interactive HTML report, *DE report*, in the results folder. The report opens automatically when the workflow has finished. It shows the numbers of up- and down-regulated genes, a volcano plot, a histogram of p-values and a gene table. You can change the fold-change and p-value thresholds in the report and see the effect immediately. See [Differential expression report](Workflow_reports.html#differential-expression-report) for a description of the report.
+
 All output results can be exported to your local computer.
 <!--
 ### Gene set enrichment analysis (Affymetrix probes)
@@ -2251,6 +2273,8 @@ A result folder ([result example][Map genes result]) is generated and contains t
 [Ensembl result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Upregulated%20Ensembl%20genes%20filtered%20(logFC%3E1)%20(Mapping%20to%20ontologies)/Ensembl%20genes
 
 [Mapping result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Common/Upregulated%20Ensembl%20genes%20filtered%20(logFC%3E1)%20(Mapping%20to%20ontologies)/GO%20(molecular%20function)
+
+At the end of the run, the workflow creates an interactive HTML report, *Enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the significant terms of all classifications on one page, with a chart of the top terms and filterable tables of all terms and the genes they contain. See [Enrichment report](Workflow_reports.html#enrichment-report) for a description of the report.
 
 ### Mapping to ontologies for multiple gene sets
 
@@ -2928,6 +2952,8 @@ A result folder is generated and contains the two resulting target tables, one a
 
 [Cluster result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/HumanPSD/E2F_promoter_track%20(ChIP-seq%20target%20genes%2C%20HumanPSD)/Proteins%20clustered/Cluster%201
 
+At the end of the run, the workflow creates an interactive HTML report, *ChIP-seq target genes report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the significant terms of all classifications, with a chart of the top terms and filterable tables, and also lists the target genes of the peaks and their network clusters. See [Enrichment report](Workflow_reports.html#enrichment-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 <!--
@@ -3100,6 +3126,8 @@ A result folder ([result example][Map genes result]) is generated and contains t
 [Ensembl result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/HumanPSD/Upregulated_top100%20(Mapping%20to%20ont%2C%20HumanPSD)/Ensembl%20genes
 
 [Mapping result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/HumanPSD/Upregulated_top100%20(Mapping%20to%20ont%2C%20HumanPSD)/HumanPSD%20(disease)
+
+At the end of the run, the workflow creates an interactive HTML report, *Enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the significant terms of all classifications on one page, with a chart of the top terms and filterable tables of all terms and the genes they contain. See [Enrichment report](Workflow_reports.html#enrichment-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -3631,6 +3659,8 @@ Tracks [Yes sites opt] and [No sites opt] presents details for each individual m
 
 The tracks can be visualized in the genome browser and this view helps to visually co-localize information on different tracks. 
 
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 Note. This workflow is available together with a valid TRANSFAC® license.Please, feel free to ask for details (info@genexplain.com).
 
 [Yes sites opt]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/GSM558469_E2F1_hg19%20filtered%20(Site%20search%20on%20track%2C%20TRANSFAC)/GSM558469_E2F1_hg19%20filtered%20Yes%20sites%20opt
@@ -3715,6 +3745,8 @@ The Modules folder (). The composite module found contains two pairs, and we can
 Both pairs contain matrices for E2F factors.
 
 For more details on the individual output tables and tracks as well as for visualization of the identified composite modules in the genome browser please refer to the description of the method Identify composite modules.
+
+At the end of the run, the workflow creates an interactive HTML report, *CMA report*, in the results folder. The report opens automatically when the workflow has finished. It shows the composite model with its matrices, the score distribution and ROC curve, and a map of the module sites in the promoters of the Yes set. See [Composite module (CMA) report](Workflow_reports.html#composite-module-cma-report) for a description of the report.
 
 **Note** This workflow is available together with a valid TRANSFAC® license.
 Please, feel free to ask for details (info@genexplain.com).
@@ -4060,6 +4092,8 @@ A result folder is generated and contains the resulting promoter track of the in
 
 [miRNA TFs]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/miRNAs_TPA%20(enriched%20motifs%20in%20miRNA%20promoters%2C%20blood)/Transcription%20factors%20Ensembl%20genes
 
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Identify enriched motifs in cell specific promoters (TRANSFAC(R))
@@ -4119,6 +4153,8 @@ A result folder is generated and contains several tables and tracks. The identif
 [Fantom_TFs]:https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/COVID_genes_Upreg%20(Enriched%20motifs%20in%2013)%20bronchial%20epithelial%20cell%20--%20normal%20specific%20promoters%2C%20Transfac)/Transcription%20factors%20Ensembl%20genes
 -->
 
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Identify enriched motifs in promoters (TRANSFAC(R))
@@ -4177,7 +4213,7 @@ Specify the promoter region relative to the transcriptional start site (TSS) as 
 
 You can select the check box **Allow big input** to allow analyzing > 500 gene promoters of your **Input yes gene set**.
 
-A result folder ([result example][enrichProm result]) is generated and contains several tables and tracks. The identified enriched transcription factor binding sites (TFBSs) are present in a summary table ([result example][enrichProm summary]) and can be visualized in the genome browser as a track ([result example][enrichProm track]). The potential transcription factors are given in a final Ensembl table ([result example][enrichProm TFs]) with annotated GeneSymbol IDs and a short description. The three most enriched binding sites (filtered by adjusted p\_value) are visualized in a colorized promoter view table ([result example][enrichProm Top3]). All identified enriched transcription factor binding sites are presented in a table ([result example][enrichProm sites]) with their corresponding transcription factor, a matrix logo, their length, enrichment scores and p_values. A html report ([result example][enrichProm html]) will summarize all results together.
+A result folder ([result example][enrichProm result]) is generated and contains several tables and tracks. The identified enriched transcription factor binding sites (TFBSs) are present in a summary table ([result example][enrichProm summary]) and can be visualized in the genome browser as a track ([result example][enrichProm track]). The potential transcription factors are given in a final Ensembl table ([result example][enrichProm TFs]) with annotated GeneSymbol IDs and a short description. The three most enriched binding sites (filtered by adjusted p\_value) are visualized in a colorized promoter view table ([result example][enrichProm Top3]). All identified enriched transcription factor binding sites are presented in a table ([result example][enrichProm sites]) with their corresponding transcription factor, a matrix logo, their length, enrichment scores and p_values.
 
 [enrichProm result]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/Upregulated_top100%20(enriched%20motifs_TRANSFAC(R))/
 
@@ -4191,7 +4227,7 @@ A result folder ([result example][enrichProm result]) is generated and contains 
 
 [enrichProm sites]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/Upregulated_top100%20(enriched%20motifs_TRANSFAC(R))/Sites
 
-[enrichProm html]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/Upregulated_top100%20(enriched%20motifs_TRANSFAC(R))/Report
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -4313,6 +4349,8 @@ A result folder is generated and contains the two resulting promoter tracks of t
 
 [miRNA TFs]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/miRNAs_TPA%20(enriched%20motifs%20in%20miRNA%20promoters%2C%20blood)/Transcription%20factors%20Ensembl%20genes
 
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Identify enriched motifs in tissue specific promoters (TRANSFAC(R))
@@ -4371,6 +4409,8 @@ A result folder is generated and contains several tables and tracks. The identif
 
 [Fantom_TFs]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/COVID_genes_Upreg%20(Enriched%20motifs%20in%2057)%20lung%20--%20normal%20specific%20promoters%2C%20Transfac)/Transcription%20factors%20Ensembl%20genes
 -->
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Identify enriched motifs in tracks (TRANSFAC(R))
@@ -4464,6 +4504,8 @@ A result folder ([result example][mealr result]) is generated and contains sever
 
 [mealr TFs]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/E2F_promoter_track%20(enriched%20motifs%202.0_TRANSFAC(R))/Transcription%20factors%20Ensembl%20genes
 
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 All output results can be exported to your local computer.
 
 ### Identify enriched motifs in tracks with MATCH (TRANSFAC(R))
@@ -4549,6 +4591,8 @@ A result folder is generated and contains several tables and tracks. The identif
 [match track]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/E2F_promoter_track%20(enriched%20motifs%203.0_TRANSFAC(R))/MATCH_track
 
 [match TFs]: https://platform.genexplain.com/bioumlweb/#de=data/Examples/User%20Guide/Data/Examples%20of%20workflows/Transfac/E2F_promoter_track%20(enriched%20motifs%203.0_TRANSFAC(R))/Transcription%20factors%20Ensembl%20genes
+
+At the end of the run, the workflow creates an interactive HTML report, *Motif enrichment report*, in the results folder. The report opens automatically when the workflow has finished. It summarizes the enriched binding motifs and the transcription factors that bind them in filterable tables. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
 
 All output results can be exported to your local computer.
 
@@ -4828,6 +4872,8 @@ The selection of the best master regulatory molecules based on Score, Z-score an
 The three *Top 3 regulators* diagrams (![](media/094b03a9bf23c613aa111e7f3a9c298d.png)) visualize the networks for each of the three top master regulators. By default., the top regulators are identified upon sorting the *Master regulators upstream 10* table 
 (![](media/5b3535df9d4879cfc60672fb8ca6a0a4.png)) by the column **Ranks sum** with the lowest rank on top.
 
+At the end of the run, the workflow creates an interactive HTML report, *Upstream analysis report*, in the results folder. The report opens automatically when the workflow has finished. It follows the analysis from the input genes to the enriched motifs, the transcription factors and the master regulators, and shows the regulatory networks of the top master regulators. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
+
 **Note** This workflow is available together with valid TRANSFAC® and TRANSPATH® licenses. Please feel free to ask for details (info\@genexplain.com).
 <!--
 ### Search for self-regulating transcription factors (TRANSFAC(R) and TRANSPATH(R))
@@ -4922,6 +4968,8 @@ If you are interested in finding reliable well-studied master regulators, e.g. t
 If you are looking for novel master regulators that are very specific for your input list, even when they are not well studied yet, you might be interested to sort by Z-score, and consider master molecules with highest Z-score values.
 
 If you are looking for a good balance between well-connected molecules and novel ones specific for your input list, you might be interested to stay with the default. sorting by Ranks sum, and consider master molecules with the lowest Ranks sum values.
+
+At the end of the run, the workflow creates an interactive HTML report, *Upstream analysis report*, in the results folder. The report opens automatically when the workflow has finished. It follows the analysis from the input genes to the enriched motifs, the transcription factors and the master regulators, and shows the regulatory networks of the top master regulators. See [Upstream analysis report](Workflow_reports.html#upstream-analysis-report) for a description of the report.
 
 <!--
 ### Upstream analysis with feedback loop (TRANSFAC(R) and TRANSPATH(R))

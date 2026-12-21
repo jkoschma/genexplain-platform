@@ -51,3 +51,18 @@ To insert a script in an existing or self-created workflow, press the “Analysi
 –script” button (![](new_images/js_scripts/js_scripts5.png)) in the toolbar. After clicking on button [...] of the **Script source**, the **JavaScript editor** opens. The script can be inserted.
 
 ![](new_images/js_scripts/js_scripts6.png)
+
+## HTML reports in workflows
+
+The interactive HTML reports that many workflows create (see [HTML reports of workflows](Workflow_reports.md)) are produced by a JS script. In these workflows, the last step is a script box named **Create HTML report**. It loads one of four report generator scripts from the folder
+
+<https://platform.genexplain.com/bioumlweb/#de=data/Examples/Scripts/Data/Workflow%20reports>
+
+- *DE report generator.js* for differential expression results,
+- *Enrichment report generator.js* for mapping to ontologies and gene set enrichment analysis,
+- *Upstream analysis report generator.js* for enriched motifs, transcription factors and master regulators,
+- *CMA report generator.js* for composite modules.
+
+At the top of the script box, a small configuration object (`cfg`) passes the paths of the results folder, the input data and the result tables of the workflow to the generator, together with the name and title of the report. The path of the report itself is defined by a workflow variable named **HTML report** (for example `$Results folder$/DE report.html`). The variable is of the type *Data element (auto-open)*, which makes the report open automatically when the workflow has finished.
+
+To add a report to a copy of a workflow that you have changed, keep the **Create HTML report** box and make sure that it is still connected to the result tables it reads, so that it runs after them. If you add or rename result tables, adjust the paths in the `cfg` object. To add a report to your own workflow, you can copy the box from a workflow that produces a similar kind of results and adapt the `cfg` object in the same way.
